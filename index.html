@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>李勁亞｜電子名片</title>
+  <meta name="description" content="李勁亞（學生）的 LINE 電子名片" />
+  <link rel="stylesheet" href="style.css" />
+  <script charset="utf-8" src="https://static.line-scdn.net/liff/edge/2/sdk.js"></script>
+</head>
+<body>
+  <main class="page">
+    <section class="card" aria-label="電子名片">
+      <div class="card-banner">
+        <span class="badge">LINE 電子名片</span>
+      </div>
+
+      <div class="card-body">
+        <div class="avatar" aria-hidden="true">亞</div>
+
+        <h1 class="name" id="card-name">李勁亞</h1>
+        <p class="title" id="card-title">學生</p>
+
+        <div class="divider"></div>
+
+        <div class="info-list">
+          <a class="info-item" href="tel:0965262277">
+            <div class="info-icon" aria-hidden="true">📞</div>
+            <div class="info-text">
+              <span class="info-label">聯絡電話</span>
+              <span class="info-value" id="card-phone">0965-262-277</span>
+            </div>
+            <span class="info-action">撥打</span>
+          </a>
+        </div>
+
+        <div class="actions">
+          <button type="button" class="btn btn-primary" id="btn-share">
+            分享名片給 LINE 好友
+          </button>
+
+          <div class="actions-row">
+            <button type="button" class="btn btn-secondary" id="btn-copy">
+              複製電話
+            </button>
+            <button type="button" class="btn btn-secondary" id="btn-vcard">
+              儲存聯絡人
+            </button>
+          </div>
+        </div>
+
+        <p class="liff-status" id="liff-status" role="status"></p>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="alert" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
