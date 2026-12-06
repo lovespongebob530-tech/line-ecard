@@ -1,6 +1,6 @@
 // 請將下方的 YOUR_LIFF_ID 替換為你在 LINE Developers 取得的 LIFF ID
 const CONFIG = {
-  LIFF_ID: "2005907989",
+  LIFF_ID: "2013017228-cbrigfcO",
   CARD: {
     name: "李勁亞",
     title: "學生",
